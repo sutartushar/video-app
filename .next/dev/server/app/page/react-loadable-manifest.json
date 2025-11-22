@@ -1,0 +1,12 @@
+{
+  "[project]/components/hls-player.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/hls-player.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_hls_js_dist_hls_mjs_f95f64b0._.js",
+      "static/chunks/_e58e3da7._.js",
+      "static/chunks/components_hls-player_tsx_2c1f0c53._.js",
+      "static/chunks/node_modules_hls_js_dist_hls_mjs_3305f6ee._.js",
+      "static/chunks/node_modules_hls_js_dist_hls_mjs_1620474f._.js"
+    ]
+  }
+}
